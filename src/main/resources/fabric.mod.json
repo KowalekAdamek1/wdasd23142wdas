@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autofurtka",
+  "version": "${version}",
+  "name": "AutoFurtka",
+  "description": "Stawia wybrany blok na wykrytym bloku i otwiera go.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autofurtka.AutoFurtkaClient"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
